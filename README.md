@@ -53,7 +53,7 @@ Ranks fill in a few seconds into the match. Ones SRLC has seen before show insta
 
 ![The Overlay page](docs/editor.png)
 
-On the **Overlay** page, pick which rank to show (best, this playlist or all-time best) and one of ten looks. Click or drag anything next to a name to move, resize or hide it, or drag a box around several parts to move them together. Changes save by themselves.
+On the **Overlay** page, pick which rank to show (best, this playlist or all-time best) and one of ten looks from the menus on top, and turn each part on or off under the board. Click or drag anything next to a name to move, resize or hide it, or drag a box around several parts to move them together. Changes save by themselves.
 
 ![Eight of the looks: Built in, Plates, Solid, Rank color, Outline, Fade, Rounded and Underline](docs/styles.png)
 
@@ -62,6 +62,10 @@ On the **Overlay** page, pick which rank to show (best, this playlist or all-tim
 ![The Session page](docs/session.png)
 
 The **Session** page shows your rank and MMR for every mode, today's record and MMR change, every match with its map and MMR change, and your past sessions. During a match it shows the live score and both teams' ranks.
+
+- **Story**: your nights as a timeline, with your best night, longest night and win streaks.
+- **Players**: your record with teammates and against opponents.
+- **Stats**: your ranks now and your career bests, MMR over time, how you play, and when you win most.
 
 Pick a theme (Glass, Broadcast, Neon, Minimal or Dashboard), a side or top menu, and one of five app icons under **Theme**.
 
